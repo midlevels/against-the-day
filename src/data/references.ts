@@ -38,7 +38,7 @@ export const references: Reference[] = [
 
 export const readingSources: ReadingSource[] = [
   { title: 'The novel', description: 'Thomas Pynchon, Against the Day (Penguin Press, 2006). The primary text; pagination varies by edition.', url: 'https://search.worldcat.org/isbn/9781594201202' },
-  { title: 'Pynchon Wiki: Against the Day', description: 'A reader-built alphabetical index and page-by-page annotations; interpretive claims should be checked against the novel.', url: 'https://against-the-day.pynchonwiki.com/wiki/index.php?title=Main_Page' },
+  { title: 'Pynchon Wiki: Against the Day', description: 'A reader-built alphabetical index and page-by-page annotations; first-appearance page references follow the U.S. edition, and claims should be checked against the novel.', url: 'https://against-the-day.pynchonwiki.com/wiki/index.php?title=Main_Page' },
   { title: 'Colorado Labor Wars', description: 'Historical overview of the strikes and their participants.', url: 'https://en.wikipedia.org/wiki/Colorado_Labor_Wars' },
   { title: 'Ludlow Massacre', description: 'Encyclopaedia Britannica’s account of the 1914 attack and its context.', url: 'https://www.britannica.com/event/Ludlow-Massacre' },
   { title: 'Wardenclyffe Tower', description: 'A historical overview of Tesla’s Long Island project.', url: 'https://en.wikipedia.org/wiki/Wardenclyffe_Tower' },

@@ -12,7 +12,7 @@ npm run dev
 npm run build
 ```
 
-The production files are written to `dist/`. Literary entries live in `src/data/`. Use `/` to focus the guide's search.
+The production files are written to `dist/`. Literary entries live in `src/data/`. Character first-appearance page references use the U.S. edition; pagination varies by edition. Use `/` to focus the guide's search.
 
 The chronology separates historical events from fictional episodes and uses approximate dates where the novel does not establish one. The reference desk includes sources for further reading; the comparative triptych is a critical framework, not an author-designated series.
 
