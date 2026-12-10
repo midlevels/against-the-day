@@ -39,7 +39,7 @@ The relative base makes the ZIP work from any directory. A normal `npm run build
 
 The atlas uses public-domain 1:110m land polygons from [Natural Earth](https://www.naturalearthdata.com/), rounded to 0.01 degrees and projected locally. The Mercator map is cropped at 80°N and 60°S; routes and fictional locations remain interpretive.
 
-The masthead uses a scan of a [1920 Tibetan postage stamp](https://commons.wikimedia.org/wiki/File:1920tibet8t.jpg), marked public domain on Wikimedia Commons.
+The masthead uses a scan of a [1920 Tibetan postage stamp](https://commons.wikimedia.org/wiki/File:1920tibet8t.jpg), marked public domain on Wikimedia Commons. The accompanying inscription གངས་སེང་གེ means "[snow lion](https://en.wikipedia.org/wiki/Snow_Lion)" and is separate from the stamp's own lettering.
 
 ## GitHub Pages
 

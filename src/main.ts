@@ -72,7 +72,7 @@ function overview(): string {
       <div class="orbit orbit-one"></div><div class="orbit orbit-two"></div><div class="orbit orbit-three"></div>
       <div class="orbit-cross horizontal"></div><div class="orbit-cross vertical"></div>
       <span class="art-star star-one">✳</span><span class="art-star star-two">✦</span><span class="art-star star-three">✧</span>
-      <figure class="seal-holder"><img class="stamp-image" src="${stampUrl}" alt="A 1920 Tibetan postage stamp bearing a snow lion"><figcaption>Tibet, Scott No. 8</figcaption></figure>
+      <figure class="seal-holder"><div class="stamp-inscription" lang="bo">༄ ༅ ། གངས་སེང་གེ ། ༅ ༄</div><img class="stamp-image" src="${stampUrl}" alt="A 1920 Tibetan postage stamp bearing a snow lion"><figcaption>Tibet, Scott No. 8</figcaption></figure>
       <div class="art-bottom"><span>LIGHT / TIME / POSSIBILITY</span><span>1893 — 1920s</span></div>
     </div>
   </section>
